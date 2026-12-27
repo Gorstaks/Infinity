@@ -1,6 +1,8 @@
-# Infinity
+# Infinity party AI
 
-A party AI script for Infinity Engine games (Baldur's Gate, Icewind Dale, Planescape: Torment and similar).
+Infinity.BS is a party behavior script for games based on the Infinity Engine. It tracks when party members detect enemies and uses that information to decide how they should act.
+
+Back up your saves and any existing script before trying it. Game editions, expansions and other mods can change which actions work. Check the [installation notes](#install) for the expected script location.
 
 ## Contents
 
@@ -26,3 +28,9 @@ The script uses the global variables `GLOBALu_Player1DetectEnemy` to `GLOBALu_Pl
 ## Author
 
 Gorstak
+
+## Legal disclaimer
+
+Game versions and mods can change how the scripts behave. Back up saves and configuration before installing. The games and their assets belong to their respective rights holders.
+
+This project is provided as is. To the extent permitted by law, the authors and contributors disclaim warranties and liability for harm arising from its use. This notice does not change any applicable license or limit rights that the law protects.
